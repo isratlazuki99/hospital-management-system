@@ -1,0 +1,643 @@
+[17-Jan-2026 11:31:44 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(63): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 13:26:55 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_wards' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Form\input.form.php:19
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Form\input.form.php(19): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(877): include('...')
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\FormUI.library.php(65): Component::view()
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsbed\edit.view.php(5): Form::input()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsBedController.php(50): Controller->view()
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(75): HmsBedController->edit()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#12 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Form\input.form.php on line 19
+[17-Jan-2026 13:46:20 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(63): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 13:46:41 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_patients' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Form\input.form.php:19
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Form\input.form.php(19): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(877): include('...')
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\FormUI.library.php(65): Component::view()
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\edit.view.php(9): Form::input()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(64): Controller->view()
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(75): HmsInvoiceController->edit()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#12 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Form\input.form.php on line 19
+[17-Jan-2026 13:50:35 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_patients' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Form\input.form.php:19
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Form\input.form.php(19): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(877): include('...')
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\FormUI.library.php(65): Component::view()
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\OPD\hmsprescription\edit.view.php(9): Form::input()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\OPD\HmsPrescriptionController.php(34): Controller->view()
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(75): HmsPrescriptionController->edit()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#12 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Form\input.form.php on line 19
+[17-Jan-2026 13:51:37 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_money_receipts' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:476
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(476): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Accounting\moneyreceipt\index.view.php(3): Model::manage()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Account\MoneyReceiptController.php(9): Controller->view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(94): MoneyReceiptController->index()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#10 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 476
+[17-Jan-2026 15:38:05 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '(id,name,role_id,password,email,full_name,created_at,photo,mobile,updated_at,ip)' at line 1 in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:252
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(252): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\System\UserController.php(39): Model->save()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): UserController->save()
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#8 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 252
+[17-Jan-2026 16:06:30 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'set name='admin',role_id='1',password='$2y$12$FH89PDSoQHQx9EiZ63B7VuER3aAefwRQWL' at line 1 in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:275
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(275): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\System\UserController.php(66): Model->update()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): UserController->update()
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#8 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 275
+[17-Jan-2026 16:09:12 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(63): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 16:09:20 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_patients' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Form\input.form.php:19
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Form\input.form.php(19): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(877): include('...')
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\FormUI.library.php(65): Component::view()
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\edit.view.php(9): Form::input()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(64): Controller->view()
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(75): HmsInvoiceController->edit()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#12 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Form\input.form.php on line 19
+[17-Jan-2026 16:17:21 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(63): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 16:18:30 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(63): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 16:19:23 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(63): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 16:20:26 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(63): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 16:20:36 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(63): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 16:20:58 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(63): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 16:23:02 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(63): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 16:23:06 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(63): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 16:24:11 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(63): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 16:24:48 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_patients' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Form\input.form.php:19
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Form\input.form.php(19): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(877): include('...')
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\FormUI.library.php(65): Component::view()
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\edit.view.php(9): Form::input()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(64): Controller->view()
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(75): HmsInvoiceController->edit()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#12 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Form\input.form.php on line 19
+[17-Jan-2026 16:34:21 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(63): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 17:08:03 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(63): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 17:15:56 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(63): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 17:33:25 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(63): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 17:33:37 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(63): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 17:34:30 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(34): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 17:34:33 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(34): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 17:34:34 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(34): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 17:34:54 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_money_receipts' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:476
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(476): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Accounting\moneyreceipt\index.view.php(3): Model::manage()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Account\MoneyReceiptController.php(9): Controller->view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(94): MoneyReceiptController->index()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#10 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 476
+[17-Jan-2026 17:35:01 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(34): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Accounting\invoice\create.view.php(6): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Account\InvoiceController.php(14): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): InvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 17:36:13 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'set name='admin',role_id='1',password='$2y$12$CyfcaNvX8LygKkv8gpqgG.sWCId5Wr1tVh' at line 1 in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:275
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(275): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\System\UserController.php(66): Model->update()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): UserController->update()
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#8 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 275
+[17-Jan-2026 17:36:20 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'set name='admin',role_id='1',password='$2y$12$5HWoy1NsJ26xpAjKGfMbzekHajnEVKY3OU' at line 1 in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:275
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(275): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\System\UserController.php(66): Model->update()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): UserController->update()
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#8 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 275
+[17-Jan-2026 17:36:37 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(34): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 17:47:11 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(34): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 17:47:23 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(34): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 18:03:11 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(34): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[17-Jan-2026 18:03:13 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_invoices' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_invoice.doc.php(34): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Hospital\hmsinvoice\create.view.php(3): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Hospital\HmsInvoiceController.php(10): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HmsInvoiceController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[18-Jan-2026 02:13:51 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_orders' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:332
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(332): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Dashboard\home\summary.view.php(7): Model::count()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Home\HomeController.php(12): Controller->view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): HomeController->summary()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#10 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 332
+[18-Jan-2026 02:14:47 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_money_receipts' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:424
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(424): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\components\intellect\Doc\hospital\create_money_receipt.doc.php(86): Model::get_last_id()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(874): include('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\libraries\UI\Doc.library.php(4): Component::view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Accounting\moneyreceipt\create.view.php(6): Doc::show()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Account\MoneyReceiptController.php(14): Controller->view()
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(80): MoneyReceiptController->create()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#10 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#11 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#12 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#13 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 424
+[18-Jan-2026 02:15:13 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'wdpf67_lazuki67.core_money_receipts' doesn't exist in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php:476
+Stack trace:
+#0 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(476): mysqli->query()
+#1 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\pages\Accounting\moneyreceipt\index.view.php(3): Model::manage()
+#2 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(49): include_once('...')
+#3 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\controllers\Account\MoneyReceiptController.php(9): Controller->view()
+#4 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\route.php(94): MoneyReceiptController->index()
+#5 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\main_content.layout.php(2): include('...')
+#6 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#7 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\views\layouts\intellect\master.layout.php(5): Layout::include()
+#8 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php(902): include_once('...')
+#9 D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\home.php(7): Layout::include()
+#10 {main}
+  thrown in D:\webserver\www\student\round67\lazuki67\Projects\Core\erp\core.php on line 476
